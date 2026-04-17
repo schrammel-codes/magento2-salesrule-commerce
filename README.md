@@ -1,11 +1,14 @@
 <h1 align="center">SchrammelCodes_SalesRule</h1>
 
+> THIS PACKAGE IS NO LONGER MAINTAINED
+> Please use <a href="https://packagist.org/packages/schrammel-codes/magento2-salesrule">schrammel-codes/magento2-salesrule</a> with included Adobe Commerce support instead.
+
 <div align="center">
     <p>Adobe Commerce add-on for the `SchrammelCodes_SalesRule` module, ensuring proper handling of Content Staging & Preview when duplicating Cart Price Rules.</p>
     <img src="https://img.shields.io/badge/magento-2.4-brightgreen.svg?logo=magento&longCache=true&style=flat-square" alt="Supported Magento Versions" />
     <a href="https://packagist.org/packages/schrammel-codes/magento2-salesrule-commerce" target="_blank"><img src="https://img.shields.io/packagist/v/schrammel-codes/magento2-salesrule-commerce.svg?style=flat-square" alt="Latest Stable Version" /></a>
     <a href="https://packagist.org/packages/schrammel-codes/magento2-salesrule-commerce" target="_blank"><img src="https://poser.pugx.org/schrammel-codes/magento2-salesrule-commerce/downloads" alt="Composer Downloads" /></a>
-    <a href="https://github.com/schrammel-codes/magento2-salesrule-commerce/graphs/commit-activity" target="_blank"><img src="https://img.shields.io/badge/maintained%3F-yes-brightgreen.svg?style=flat-square" alt="Maintained - Yes" /></a>
+    <a href="https://github.com/schrammel-codes/magento2-salesrule-commerce/graphs/commit-activity" target="_blank"><img src="https://img.shields.io/badge/maintained%3F-no-darkred.svg?style=flat-square" alt="Maintained - No" /></a>
     <a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License - MIT"/></a>
 </div>
 

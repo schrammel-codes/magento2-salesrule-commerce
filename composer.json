@@ -29,5 +29,6 @@
         "psr-4": {
             "SchrammelCodes\\SalesRuleCommerce\\": ""
         }
-    }
+    },
+    "abandoned": "schrammel-codes/magento2-salesrule"
 }
